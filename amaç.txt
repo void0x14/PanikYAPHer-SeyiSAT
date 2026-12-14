@@ -1,0 +1,3 @@
+bütün güvenlik duvarlarını, korumaları, karmaşıklıkları, zaman çalma yollarını, tavşan deliklerini, vm-protectleri, saldırganın maliyetini arttırmayı hedefleyen bütün her şeyi tam otonom ortadan kaldırmayı amaçlayan bir repoyuz.
+bunu da bütün bu güvenlikleri korumaları falan filan tam otonom şekilde gerçek zamanlı olarak takip edip, yaptıklarını analiz edip, counter attack alarak ve 8 boyutlu satranç yaparak yapıyoruz.
+yarın bu adamların napacağını tahmin etmiyoruz, 5 yıl sonra napacağını bile öngörerek adam gibi threat intellegience yaparak taklaya getiriyoruz bu arkadasları

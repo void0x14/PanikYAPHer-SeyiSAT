@@ -1,0 +1,7 @@
+ilk etapta toplanıp bakılıp incelencek kaynaklar;
+https://github.com/topics/software-protection
+https://github.com/topics/android-security
+https://github.com/topics/ai-security
+https://github.com/topics/binary-protection
+https://github.com/topics/llm-security
+https://github.com/topics/obfuscation
